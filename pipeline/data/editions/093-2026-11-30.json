@@ -1,0 +1,47 @@
+{
+  "number": 93,
+  "date": "2026-11-30",
+  "stories": [
+    {
+      "slug": "coding-not-solved-engineering-skills-remain",
+      "primary_lens": "ai-education",
+      "lenses": [
+        "ai-education",
+        "l-and-d"
+      ],
+      "relevance_score": 8,
+      "headline": "Coding is automated, but engineering judgment still can't be—Simon Willison on what's actually changed",
+      "dek": "The bottleneck has shifted from writing code to deciding what to build, how to build it safely, and making sure it performs—work that requires deep technical experience.",
+      "summary": "In a follow-up conversation on Lenny Rachitsky's podcast, Simon Willison pushed back against the idea that widespread adoption of AI coding agents means the engineer's role is finished. The technical act of typing code—once a core skill and source of satisfaction for many developers—has largely been automated. But Willison argues that the actual work of engineering is still almost entirely human: understanding what's feasible to build, evaluating design trade-offs, assessing performance and security characteristics, and making decisions about what matters for a given problem.\n\nWillison went further to suggest that experienced technical judgment is now more essential, not less. Someone without deep engagement with the technical details of a system may be able to generate code, but creating software that works reliably for other people requires the kind of reasoning that comes from years of engineering practice. The skill bottleneck hasn't disappeared—it's moved upstream.\n\nThe conversation also touched on broader shifts in software work. Willison noted that \"the job is management now\" for many engineers, and suggested that mid-career engineers and mathematicians may face the most disruption. He also flagged that the default competitive advantages many software companies relied on—being the ones who could move fastest—have largely evaporated.",
+      "why_it_matters": "For your consulting work and workshops, this reframes what AI automation actually changes in engineering teams: it's not about eliminating engineer roles, but about redirecting what expertise matters. As you build your own AI knowledge, understanding where human judgment remains irreplaceable helps clarify where to invest learning effort. For India's AI ecosystem, this matters because it suggests that the value creation in software—and therefore the career premium—will increasingly concentrate among engineers who can architect systems, evaluate trade-offs, and ensure quality, not in raw coding speed.",
+      "potential_use": "Use this as a framework in workshops: map which tasks in a typical software project are now automated (implementation), which require human judgment (design, trade-off analysis, quality gates), and which are entirely new (managing and validating AI agents). This helps teams identify where to redeploy experienced engineers and what skills to develop. Also consider it a teaching point about the limits of AI automation in knowledge work—not all cognitive work is equally vulnerable to automation.",
+      "sources": [
+        {
+          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+          "publisher": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        }
+      ]
+    },
+    {
+      "slug": "rocket-coding-ai-startup-shuts-down",
+      "primary_lens": "india-ecosystem",
+      "lenses": [
+        "india-ecosystem"
+      ],
+      "relevance_score": 7,
+      "headline": "Rocket, an Indian AI coding startup, shuts down after investor funding pull",
+      "dek": "The Accel and Salesforce-backed platform raised $25.2M total but collapsed when due diligence found revenue discrepancies and its CEO faced a critical health crisis.",
+      "summary": "Rocket, a Gujarat-based AI platform for code generation that pivoted from its original DhiWise model in mid-2024, is winding down by December 31. The startup had attracted strong backing—a $15 million seed round from Salesforce Ventures, Accel, and Together Fund in September 2024—on the back of claimed 400,000 users and $4.5 million ARR at announcement.\n\nThe collapse stemmed from two compounding failures. First, financial due diligence by EY ahead of a planned $40–50 million Series A uncovered substantial gaps between Rocket's reported revenue claims (around $60 million ARR to investors) and what could be verified in bank records and accounting (reportedly single-digit millions). Rocket disputed the findings, stating its revenue reporting followed industry standards, but the discrepancies were never fully resolved. Second, co-founder and CEO Vishal Virani suffered a critical cardiac event in late September that required him to step back for health and family reasons, creating uncertainty about his return timeline.\n\nInvestors, facing both the revenue questions and Virani's absence, canceled the funding round rather than continue. With only a couple of months of runway remaining and the CEO's recovery timeline unclear, Rocket's stakeholders concluded the company could not sustain product development or meet its revenue targets. An external agency has been appointed to oversee an orderly wind-down, liquidate the company, and distribute remaining funds to employees after obligations to investors are met. Rocket has raised $25.2 million in total equity funding and claims over 1.5 million platform users to date.",
+      "why_it_matters": "This failure illuminates three structural tensions in India's AI startup ecosystem: the difficulty of competing in crowded, global developer-tool markets (Lovable and Replit remain better-funded and more entrenched); the gap between early growth metrics and sustainable unit economics at the Series A stage; and the singular dependency risk when a founder-led venture loses its CEO mid-fundraise, with no clear succession framework. For anyone building or advising Indian AI startups, Rocket's path from $15M seed and 400K users to collapse within 15 months is a cautionary case study in revenue verification and founder risk management.",
+      "potential_use": "In your India ecosystem tracking: document Rocket as a data point on Series A funding winter for Indian AI startups and the credibility challenges arising from early-stage overstatement of metrics. For workshops: use the founder-dependency and revenue-reporting issues as a case study in due diligence rigor and stakeholder communication during founder absence. For consulting: advise clients on how to structure independent revenue verification and succession planning when fundraising, especially post-seed.",
+      "sources": [
+        {
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "publisher": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    }
+  ]
+}
