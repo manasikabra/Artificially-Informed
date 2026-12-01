@@ -1,0 +1,171 @@
+{
+  "number": 94,
+  "date": "2026-12-01",
+  "stories": [
+    {
+      "slug": "netomi-agentic-digital-experience-platform",
+      "primary_lens": "industry-usecases",
+      "lenses": [
+        "industry-usecases",
+        "l-and-d"
+      ],
+      "relevance_score": 8,
+      "headline": "Netomi builds agentic platform for real-time enterprise digital experience optimization",
+      "dek": "The startup's ADX Studio uses OpenAI models and stream-based architecture to continuously adapt websites and apps to individual customer behavior and business goals.",
+      "summary": "Netomi has released the Agentic Digital Experience (ADX) Studio, a platform that treats an enterprise's entire digital presence—websites and apps—as a single intelligent system. Rather than encoding customer journeys in advance, the system uses OpenAI's frontier models to reason about which experiences to show each visitor in real time, weighing trade-offs across marketing, commerce, and service teams simultaneously.\n\nThe platform rests on three technical breakthroughs. First, a stream-based AI architecture that processes continuous interaction events (what customers see, where they click, how long they linger) rather than discrete chatbot turns, allowing it to adapt layout, content, and offers together. Second, a graph-structured model of the brand's digital world—products, content assets, policies, actions—built before visitors arrive. Third, \"primed reasoning\" that pre-computes how the brand's assets fit together, so live reasoning only focuses on what has changed during a visit.\n\nIn practice, Netomi ingests signals like purchase history, in-session behavior, product availability, and customer queries. It surfaces \"micro-elicits\"—inline conversational prompts—when needed. It optimizes across business objectives using multi-objective reasoning: for example, weighing a promotion's potential to drive repeat purchases against the risk of higher returns. Teams interact via natural language through a Cortex interface and can test changes on synthetic audiences before going live.\n\nThe architecture borrows its model from autonomous vehicles: Waymo maps the city before the first ride and responds to live signals; Netomi maps the brand's digital presence before the first visit, then adapts in real time as new signals arrive.",
+      "why_it_matters": "This is a production-grade agentic system handling millions of customer interactions simultaneously, solving a core enterprise problem—balancing competing business functions at scale. For your consulting work, it demonstrates exactly how agents move beyond isolated chatbots to reshape entire customer journeys in real time. For workshops, the technical architecture (stream-based reasoning, graph models, primed inference) is a concrete blueprint for agentic design that trades off reasoning time and cost. The multi-objective optimization piece is especially relevant: showing how agents make decisions when different teams have conflicting success metrics.",
+      "potential_use": "Use Netomi's ADX Studio as a primary case study in workshops on agentic workflows—walk through how stream-based architecture differs from turn-based chat, and why that matters for continuous adaptation. For Applicative AI's consulting practice, this architecture (priming brand context into graph models, then using live reasoning only for changed signals) is a reusable pattern for other complex, multi-objective enterprise domains. The example of weighing promotion risk against repeat-purchase upside is a teachable moment on how to encode business judgment into agent reasoning.",
+      "sources": [
+        {
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "publisher": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/netomi-2026"
+        }
+      ]
+    },
+    {
+      "slug": "dr-tulu2-open-research-agent",
+      "primary_lens": "ai-education",
+      "lenses": [
+        "ai-education"
+      ],
+      "relevance_score": 8,
+      "headline": "Allen AI releases DR Tulu 2, open research agent trained in simulated environments",
+      "dek": "The 4B-parameter model outperforms larger closed competitors on research benchmarks without distillation, using a framework that generates training environments automatically.",
+      "summary": "Allen AI released DR Tulu 2, an open-source deep research agent with 4 billion parameters that beats larger proprietary models and other open baselines across nine of ten benchmarks. The model achieves this performance through reinforcement learning in simulated training environments, rather than through distillation from larger teachers.\n\nThe key innovation is DR-Anything, a framework that automatically generates training environments starting from document collections and seed questions. It synthesizes training questions with grading criteria, assembles realistic (imperfect) document collections by mining web results, and uses BM25 retrieval to simulate real-world research conditions. This eliminates the need for expensive live-web search API calls during training—cutting costs from $4,548 per run to $17.52, while also removing rate-limit dependencies and latency bottlenecks that previously made long-horizon agent training impractical.\n\nThe researchers trained DR-Tulu2-4B sequentially on three specialized environments—General Web, Science, and Finance—each designed to develop different research skills. Training on 128,000-token context windows and up to 150 tool calls per attempt, the agent learned to search iteratively, read full pages with command-line utilities, and synthesize evidence across sources. Critically, agents trained entirely in simulation matched or outperformed those trained on live web on all three evaluation domains, with no observed sim-to-real transfer gap.\n\nAllen AI is releasing the model weights, training infrastructure, methodology, and simulated environments fully open, enabling reproducibility and custom environment design by other researchers.",
+      "why_it_matters": "For your AI consultancy and workshops, DR Tulu 2 demonstrates that open agentic systems can now achieve state-of-the-art research performance without proprietary APIs or massive scale—a practical shift that changes what's deployable and teachable. The DR-Anything framework itself is the more generalizable insight: showing how to decouple agent training from live APIs through automated simulation is a methodology applicable to many agent types (coding, planning, retrieval). And the finding that training in diverse domains transfers across benchmarks suggests a path for building more capable agents with relatively modest compute budgets.",
+      "potential_use": "Use DR Tulu 2 and DR-Anything as a workshop case study on agent training methodologies—it concretely shows the trade-offs between live-environment and simulated-environment RL, and how environment design (retriever strength, document realism, context window size) shapes learned behavior. The open release also makes it a hands-on demo candidate: clients can build custom research agents on their own document collections without external API dependencies, lowering adoption friction for real-world research or compliance applications.",
+      "sources": [
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "publisher": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ]
+    },
+    {
+      "slug": "google-antigravity-multi-agent-workflows",
+      "primary_lens": "industry-usecases",
+      "lenses": [
+        "industry-usecases",
+        "ai-education"
+      ],
+      "relevance_score": 8,
+      "headline": "Google's Antigravity uses multiple AI models dynamically to automate multi-day coding tasks",
+      "dek": "Orchestrator switches between Gemini 4 models mid-task to reach near-peak performance 19% faster, while /swarm coordinates parallel agents across large migrations.",
+      "summary": "Google DeepMind's Antigravity platform, led by Varun Mohan, moves beyond single-model coding assistants by dynamically routing tasks across Gemini 4 Neon, Hydrogen, and Carbon within a single workflow. The system's Orchestrator component switches models as task complexity shifts—Carbon performs architecture planning and verification, while Hydrogen executes routine edits and testing faster. On Terminal-Bench 4.0, this approach achieves near-Carbon success rates while reducing execution time by 19% and quota usage by 24%.\n\nFor larger efforts like multi-package migrations, the /swarm feature coordinates parallel agents in isolated workspaces to prevent edit collisions, with verifier agents running tests and challenging changes. The platform provides visibility into agent reasoning through a Swarm UI showing live message boards, agent rosters, and trajectory graphs, allowing engineers to inspect and redirect agents mid-task.\n\nMohan emphasizes that real production codebases differ fundamentally from benchmark problems: they involve implicit contracts, cross-service dependencies, and underspecified requirements. This insight has shaped Antigravity's design through feedback from over 100,000 Googlers using it daily. He argues that effective agent use requires codebases designed for verification—fast deterministic tests, clean build signals, and isolated environments let agents self-correct before humans review diffs.",
+      "why_it_matters": "For your consultancy, this demonstrates how production AI agents work at scale and what engineering practices unlock their potential—a gap between benchmark performance and real-world reliability that affects every client deployment. The shift from line-by-line thinking to task-level handoffs with async progress tracking is redefining what software engineering workflows look like, creating opportunities to advise clients on codebase readiness and agent integration. Understanding Antigravity's model orchestration strategy gives you a concrete technical reference point for teaching how frontier models can specialize within single complex tasks.",
+      "potential_use": "Use Orchestrator's dynamic model-switching as a workshop case study on routing patterns and cost-performance trade-offs in multi-model systems. For consulting engagements, assess clients' codebases against Mohan's criteria (test speed, compiler signals, environment isolation, living docs) as a readiness rubric for agent integration—this becomes a tangible diagnostic tool. The /swarm design pattern and verifier agents also model how to structure multi-agent workflows for verification, applicable to your own AI product designs.",
+      "sources": [
+        {
+          "title": "How agents are reshaping software engineering",
+          "publisher": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+        }
+      ]
+    },
+    {
+      "slug": "soket-27m-india-sovereign-ai",
+      "primary_lens": "india-ecosystem",
+      "lenses": [
+        "india-ecosystem"
+      ],
+      "relevance_score": 8,
+      "headline": "India's government funds Soket AI with $27M for sovereign foundation models",
+      "dek": "The IndiaAI Mission backs Bengaluru startup with compute resources and cash after private VCs rejected its model-building ambitions.",
+      "summary": "Soket AI, a Bengaluru-based startup founded in 2019, has secured a $27 million funding round led by the Indian government through the IndiaAI Mission, an initiative launched in 2024 with over $1 billion in budget to build domestic AI capabilities. The round comprises $21 million in government support (mostly in computing and storage resources via data center operator Yotta, structured as convertible equity plus grants) and $6 million in private investment from Bajaj Finserv, Pennant Technologies, and Finvolve. CEO Abhishek Upperwal spent two years pitching private investors before government backing arrived; VCs were skeptical of building foundation models in India and pushed the startup toward application development instead.\n\nSoket has developed Eka-1, a 26.3-billion-parameter model optimized for math, coding, and reasoning tasks, with weights released on Hugging Face. The model uses a hybrid architecture that activates roughly 3 billion parameters per token, making it efficient enough to run locally on an M3 MacBook. Prioritizing 22 Indian languages and others spoken across the Global South, the startup has spent $2–3 million on its final training run. The government allocated about 1,536 Nvidia H100 GPUs to Soket for one year; the company has consumed 40–50% of that compute so far.\n\nSoket is targeting sectors like defense, banking, fintech, and cybersecurity where foreign AI dependency poses perceived security risks. The startup is already engaged with organizations in those sectors but has not yet signed paying customers. Upperwal confirmed talks for a Series B exceeding $200 million, expected to close within four to six months. Soket plans to release a 120-billion-parameter model in Q1 2027 and a trillion-parameter model in H2 2027, though the latter effort will require additional funding.\n\nThis funding round reflects a deliberate shift in India's AI strategy: government-led infrastructure subsidies rather than venture capital-driven model development. As of February 2026, the Indian government had allocated roughly $238 million across 12 organizations—startups and academic institutions—to develop foundation models, with nearly half going to the BharatGen consortium.",
+      "why_it_matters": "For your India ecosystem tracking: this demonstrates the IndiaAI Mission moving beyond rhetoric into concrete infrastructure deployment—Soket's access to 1,536 H100 GPUs and mixed grant/convertible structure shows how state backing bypasses private VC skepticism about domestic model development. For your consulting practice: Soket's customer pipeline (defense, banking, fintech) and emphasis on sovereign AI for regulated sectors suggests a viable go-to-market angle distinct from U.S. competitors. The gap between private investor skepticism and government commitment reveals where enterprises in India see real differentiation value.",
+      "potential_use": "Use Soket as a case study in workshops on how government-backed infrastructure can reshape startup economics—the $21M compute subsidy fundamentally changes unit economics compared to U.S. private-VC-funded peers. For consulting: the sovereign AI + regulated sectors angle (defense, banking, cybersecurity) is a defensible positioning framework worth exploring with clients in India's enterprise space. India ecosystem note: track whether Soket's Series B closes on claimed timeline and at what valuation—a bellwether for whether IndiaAI Mission's \"convertible at 30% discount\" structure is actually accelerating private capital or creating distortion.",
+      "sources": [
+        {
+          "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "publisher": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+        }
+      ]
+    },
+    {
+      "slug": "ibm-granite-docling-v2-compact-document-conversion",
+      "primary_lens": "industry-usecases",
+      "lenses": [
+        "industry-usecases",
+        "ai-education"
+      ],
+      "relevance_score": 7,
+      "headline": "IBM releases Granite Docling V2: compact models for end-to-end document conversion",
+      "dek": "Two open vision-language models preserve document structure, tables, and formulas in a single step—no information loss from traditional extraction tools.",
+      "summary": "IBM's Docling team has released Granite Docling V2, two compact vision-language models designed to convert any document page into structured, complete output while preserving layout, tables, formulas, code, and reading order. The 2B model delivers highest accuracy across ten benchmarks; the 500M model trades minor accuracy for speed (18.49 pages per second on a single H100) and is optimized for large-scale conversions by selectively examining dense or complex pages.\n\nBoth models output to DocLang, an open document format developed by a working group that includes IBM, NVIDIA, Red Hat, ABBYY, and HumanSignal. This avoids flattening documents into plain text—each heading, paragraph, table, formula, and image retains its type, position on the page, and place in reading order. A single DocLang output converts to Markdown, HTML, or JSON for downstream use in search, retrieval-augmented generation, or agent workflows.\n\nThe models are open-source under Apache 2.0, compatible with Hugging Face Transformers, vLLM for serving, and MLX-VLM on Apple hardware. Flash variants provide additional speed gains for IBM watsonx deployment. Playground and benchmarking tools are available at docling.ai.",
+      "why_it_matters": "For your consulting and workshops, Docling V2 exemplifies how compact, purpose-built vision-language models solve real enterprise workflows—document automation at scale without the typical accuracy-speed tradeoff. The structured output (DocLang) and downstream integration points (RAG, agents, search) show how to architect knowledge-extraction systems that preserve semantic meaning. This directly applies to building AI solutions for clients managing large document collections across financial, scientific, or compliance domains.",
+      "potential_use": "Use Docling V2 as a workshop demo for document-to-knowledge pipelines: show students how to extract tables and formulas from PDFs, convert to structured formats, and feed into retrieval or agent systems. For Applicative AI engagements, this is a foundation pattern for automating intake of unstructured client documents (contracts, reports, forms) into downstream AI workflows—with measurable accuracy benchmarks for different model sizes.",
+      "sources": [
+        {
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "publisher": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+        }
+      ]
+    },
+    {
+      "slug": "amazon-ergo-open-weight-model",
+      "primary_lens": "industry-usecases",
+      "lenses": [
+        "industry-usecases",
+        "ai-education"
+      ],
+      "relevance_score": 7,
+      "headline": "Amazon releases Ergo, an open-weight model built to run on its own chips",
+      "dek": "The 1.1 trillion-parameter model lets enterprises do AI inference without sending prompts and data to external model providers.",
+      "summary": "Amazon has released Ergo, its first internally developed open-weight AI model with 1.1 trillion parameters, optimized for long-horizon agentic tasks. Unlike proprietary models from Anthropic or OpenAI served through AWS, Ergo can be downloaded and run on enterprise infrastructure or through open frameworks like SGLang and vLLM. The model achieves 400 tokens per second when run on AWS's Trainium3 chip via Amazon Bedrock, with a \"turbo mode\" reaching over 2,200 tokens per second.\n\nThe core pitch is data protection: enterprises can keep their prompts and context—what the industry calls \"context exhaust\"—on-premises rather than sending them to external model providers. Amazon's VP Ron Diamant framed this as addressing two customer needs: keeping prompts private and controlling costs. The tight coupling between Ergo and AWS hardware is intentional; Amazon's chip and AI teams were reorganized to work closely together, surfacing that model architecture and silicon design were misaligned under the old structure.\n\nErgo has already been trained for coding tasks and is positioned as an alternative to reasoning models like Claude when speed-per-task or cost-per-task matters more than raw capability. The model took roughly six months to develop under a new organizational structure created by Senior Vice President Peter DeSantis.",
+      "why_it_matters": "For your consulting work: Ergo is a tangible case study in how cloud providers are using open-weight models and proprietary silicon to solve a genuine enterprise governance gap—controlling what happens to sensitive prompts and data. This shapes real conversations with clients about where to run inference and what trade-offs they're making between capability and data control. For your teaching: the model illustrates how hardware and software design need to co-evolve, and why enterprises increasingly view open-weight models as a governance tool, not just a cost lever.",
+      "potential_use": "Use Ergo as a workshop demo of inference cost and latency trade-offs: compare token throughput, cost per task, and data residency across Ergo (open-weight, on-premises), Ergo via Bedrock (closed infrastructure), and proprietary models. Walk through the decision tree an enterprise would use to choose. This reveals why open-weight models are becoming infrastructure decisions, not just model evaluations.",
+      "sources": [
+        {
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "publisher": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ]
+    },
+    {
+      "slug": "caelus-space-structural-collapse-prediction",
+      "primary_lens": "industry-usecases",
+      "lenses": [
+        "industry-usecases",
+        "l-and-d"
+      ],
+      "relevance_score": 7,
+      "headline": "Israeli startup uses satellite imagery AI to predict building collapses before they happen",
+      "dek": "Caelus Space's models detect millimeter-scale ground movements from orbit, claims it could have flagged Surfside and Millennium Tower years earlier.",
+      "summary": "Caelus Space, founded by two former Israeli military officers with drone and satellite analysis backgrounds, has built AI models that detect tiny structural movements in buildings, bridges, and roads using satellite imagery alone. The company requires only an address from customers—no on-site inspections—and measures ground deformation down to two millimeters, then cross-references against a proprietary database of geotechnical failure patterns to flag instability risk.\n\nThe startup claims retrospective analysis shows its software would have detected warning signs in the 2021 Surfside condo collapse (98 deaths) more than a year before failure, and in San Francisco's Millennium Tower sinking long before the $100 million foundation repair became necessary. Three customers are already paying—including a major insurer and reinsurer—using the system to underwrite policies and monitor existing portfolios. Highway and rail operators can apply it to prioritize maintenance.\n\nCaelus currently relies on public satellite data refreshed every six days. The company plans to launch its own constellation of four satellites to capture sharper imagery multiple times daily, expanding the addressable market to construction firms needing continuous monitoring. The startup raised $3 million pre-seed from Verdict Capital in 2025.",
+      "why_it_matters": "This is a concrete demonstration of AI delivering measurable risk reduction in a high-stakes domain where human inspection is expensive and incomplete. For your consultancy, it's a proven use case combining computer vision, geotechnical domain knowledge, and insurance economics—the kind of vertical-specific AI play your clients often attempt. The retrospective claims on real disasters (Surfside, Millennium Tower) also illustrate how to frame AI's potential impact in workshops and pitches, though the distinction between retrospective analysis and genuine prediction matters for credibility.",
+      "potential_use": "Use this as a workshop case study on AI for infrastructure risk management—walk through how the team extracted domain expertise (failure patterns) into a machine-learning feature set, and how they packaged computer vision outputs for insurance and operations customers. Also a strong India angle: municipal infrastructure monitoring in growing cities where inspection capacity lags construction pace is an underserved market; explore whether satellite-based structural monitoring could apply to India's bridge, road, and building stock.",
+      "sources": [
+        {
+          "title": "This startup uses AI to predict building and bridge collapses from space",
+          "publisher": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+        }
+      ]
+    },
+    {
+      "slug": "aries-global-500m-ai-rollup-funding",
+      "primary_lens": "industry-usecases",
+      "lenses": [
+        "industry-usecases"
+      ],
+      "relevance_score": 7,
+      "headline": "Aries Global raises $500M to acquire and AI-enhance established software firms",
+      "dek": "The U.K. startup plans to scale from $15–20M ARR acquisitions to targets as large as $250M, embedding engineers to integrate AI rather than cutting costs.",
+      "summary": "Aries Global, a two-year-old U.K. startup founded by Michael Mitterlehner and Thibaut Ceyrolle, has closed $500 million in nondilutive growth financing from General Catalyst's Customer Value Fund. The capital will fuel an expansion in Aries' acquisition strategy—so far it has bought over 10 B2B software companies serving public sector, financial services, and healthcare customers, including IS Decisions, a 26-year-old French security software provider.\n\nAries differs from traditional PE rollups and competitors like Bending Spoons in its growth philosophy. Rather than improve margins through cost-cutting, Aries embeds forward-deployed engineers at acquired companies to build AI into their products. This positions AI integration as a revenue accelerator rather than a margin play. The $500M gives Aries the capital to pursue significantly larger acquisitions; Mitterlehner said the company is in talks to buy a software business with $250 million in annual recurring revenue, up from its historical range of $15–20M ARR targets.\n\nGeneral Catalyst's CVF typically finances customer acquisition in exchange for revenue share; with Aries, it has adapted the model to finance acquisitions themselves in exchange for a share of income from the acquired businesses. Similar \"buy, embed, and hold\" strategies are gaining traction—Beacon Software raised $225 million on the same thesis in June.",
+      "why_it_matters": "For your consulting practice, Aries demonstrates a scalable pattern for enterprise AI deployment: acquire existing customer relationships and product infrastructure, then systematically infuse AI capabilities to unlock new revenue. This model—capital-intensive but risk-reduced compared to building from zero—is becoming a playbook competitors are copying. Understanding this strategy helps you advise clients on make-vs.-buy decisions for AI transformation and positions you to help mid-market software companies evaluate acquisition offers or partner opportunities from AI-focused buyers.",
+      "potential_use": "Consider a workshop module on \"AI Integration Playbooks: From Acquisition to Product Enhancement\"—use Aries as a live case study of how deployed AI engineers drive growth in legacy systems. For your consultancy, this is a partnership or advisory angle: software companies facing private equity interest now have an alternative buyer model to understand. For India's ecosystem, track whether Indian software firms or rollups adopt this playbook to consolidate and AI-enhance the crowded Indian SaaS landscape.",
+      "sources": [
+        {
+          "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+          "publisher": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+        }
+      ]
+    }
+  ]
+}
